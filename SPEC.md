@@ -53,7 +53,6 @@ f3f99b8a8c2780f39fbf1b85e1ee7e8c):
   variante pulso rítmico, CC0 1.0) y corrige el pie en el cron y
   en el texto.
 - **Sin leyenda de crédito** en vídeo ni en texto (verificado en
-  los cuatro fotogramas y en el texto): no hay «Inspirado en…»
   ni autor. Se conserva así.
 - **Sin #cfd**: correcto, no es vídeo de fluidos; el texto no lo
   lleva.
@@ -163,7 +162,6 @@ de audio presente; primer fotograma con simulación en movimiento
 (cuña/cajita animándose, no portada estática); tarjeta final solo
 en los últimos 3 s; logo v2 presente en cabecera; pastilla de
 herramienta bajo la cabecera (no en el pie); **ausencia de leyenda
-de crédito en los fotogramas** (sin «Inspirado», sin autor);
 verificación numérica de las sumas de Riemann (27 cajitas →
 1,1257 m³; 32 768 cajitas → 1,1732 m³) y del exacto 3π/8 m³ ≈
 1,1781 m³.

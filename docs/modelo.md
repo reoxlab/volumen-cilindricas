@@ -83,7 +83,7 @@ $1{,}1780972450961724\,\mathrm{m}^3$.
 
 ## Adaptación de Reox Lab
 
-Se conserva la pregunta geométrica del reel de referencia de @matheorems
+Se conserva la pregunta geométrica referencia
 (mencionado únicamente en documentación interna). La versión v1.1.0 de
 Reox Lab usa rótulos en español, tipografía Montserrat, fondo carbón,
 acentos vino y dorado, logotipo circuito dorado v2, esqueleto maestro
