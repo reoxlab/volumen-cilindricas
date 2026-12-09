@@ -83,8 +83,10 @@ $1{,}1780972450961724\,\mathrm{m}^3$.
 
 ## Adaptación de Reox Lab
 
-Se conserva la pregunta geométrica del reel de @matheorems. La versión
-de Reox Lab usa rótulos en español, tipografía Montserrat, fondo carbón
-y acentos vino y dorado. Se explicita la regla de muestreo, se presentan
-siete refinamientos calculados en Python y se acredita al cierre la
-pista libre «Heroic Age» de Kevin MacLeod.
+Se conserva la pregunta geométrica del reel de referencia de @matheorems
+(mencionado únicamente en documentación interna). La versión v1.1.0 de
+Reox Lab usa rótulos en español, tipografía Montserrat, fondo carbón,
+acentos vino y dorado, logotipo circuito dorado v2, esqueleto maestro
+de 45,0 s exactos y música propia sintetizada bajo licencia CC0 1.0.
+Los paneles 3D se generan con Matplotlib y la composición 9:16 con
+pygame, Pillow, Pygments y FFmpeg.

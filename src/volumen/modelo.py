@@ -39,14 +39,12 @@ def suma_riemann(n, f=None, limites=LIMITES):
     y radianes. Si f es None se integra 1 y el resultado está en m³.
     """
     ejes = particion(n, limites)
-    volumen_parametrico = ((ejes[0][-1] - ejes[0][0])
-                           * (ejes[1][-1] - ejes[1][0])
-                           * (ejes[2][-1] - ejes[2][0]) / n**3)
-    intervalos = [zip(eje[:-1], eje[1:]) for eje in ejes]
-    puntos = map(muestra, product(*intervalos))
+    dr, dtheta, dz = ((e[-1] - e[0]) / n for e in ejes)
+    cajas = product(*(zip(e[:-1], e[1:]) for e in ejes))
+    puntos = (muestra(caja) for caja in cajas)
     if f is None:
-        return volumen_parametrico * fsum(r for r, _, _ in puntos)
-    return volumen_parametrico * fsum(r * f(r, theta, z) for r, theta, z in puntos)
+        return dr * dtheta * dz * fsum(r for r, _, _ in puntos)
+    return dr * dtheta * dz * fsum(r * f(r, theta, z) for r, theta, z in puntos)
 
 
 def volumen_exacto(limites=LIMITES):

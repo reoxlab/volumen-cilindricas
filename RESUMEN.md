@@ -1,25 +1,26 @@
-# Volumen en cilíndricas — v1.0.0
+# Volumen en cilíndricas — v1.1.0
 
-Se completaron el modelo en Python, las siete escenas del reel en
-español, la documentación matemática y el borrador para publicación.
-La nota se escribió y cotejó en
-`/home/reox/reoxlab/ReoxLab/Notas/Proyectos/volumen-cilindricas/Volumen en cilíndricas — v1.0.0.md`.
+Se actualizó el proyecto al esqueleto maestro v1.1.0 de Reox Lab (45,0 s
+exactos), con logotipo circuito dorado v2 en cabecera y tarjeta final,
+pastilla «Simulado con Python» bajo la cabecera, gancho animado desde el
+fotograma 0, comparación de arcos, núcleo de código real de
+`src/volumen/modelo.py`, siete refinamientos con gráfica de convergencia,
+veredicto completo y música propia sintetizada CC0 1.0.
 
-El [MP4 final](video/volumen-cilindricas-v010-9x16.mp4) se generó en
-Magi con prioridad `nice -n 19`. Dura **46,000 s** y contiene
-1 380 fotogramas de 1080 × 1920 a 30 fps, codificados en H.264.
-La pista instrumental AAC dura 46,000 s. Su nivel medio es −20,1 dBFS
-y su pico es −3,9 dBFS, medidos con FFmpeg.
+El [MP4 final](video/volumen-cilindricas-9x16-v110.mp4) se generó en
+Skynet con `/home/rixuko/venvs/reoxlab-render`. Dura **45,000 s** y
+contiene 1 350 fotogramas de 1080 × 1920 a 30 fps, codificados en H.264
+(`yuv420p`). La pista instrumental AAC mono a 48 kHz dura 45,000 s, con
+nivel medio −23,7 dBFS y pico −10,6 dBFS medidos con FFmpeg.
 
-MD5 · `f3f99b8a8c2780f39fbf1b85e1ee7e8c`
+MD5 · `45216c52e0ef9b0934fefc567b21620e`
 
 ## Verificación
 
-`bash scripts/render_todo.sh` terminó con **21 pruebas aprobadas**.
-Se ejecutaron 19 pruebas del modelo y la composición antes del render
-y dos del MP4 y los PNG generados al finalizar. Se revisaron las siete
-escenas. Pytest mostró un aviso de obsolescencia de `pkg_resources`
-emitido por pygame.
+`pytest` terminó con **29 pruebas aprobadas** (11 del modelo matemático,
+16 del render/esqueleto maestro/audio CC0 y 2 de secuencias y metadatos
+del MP4 final). Se extrajeron y revisaron fotogramas del MP4 en `t=0`,
+`t=5`, `t=11`, `t=16`, `t=22`, `t=32`, `t=39` y `t=43,5`.
 
 ## Refinamientos
 
@@ -40,8 +41,9 @@ $1{,}1781\,\mathrm{m}^3$.
 | 24 | 13 824 | 1,1716 |
 | 32 | 32 768 | 1,1732 |
 
-## Crédito musical
+## Música
 
-El cierre conserva el crédito CC BY 3.0 de la edición histórica de
-«Heroic Age». El catálogo actual de Incompetech ofrece la pieza bajo
-CC BY 4.0. El README enlaza ambas referencias.
+Pista instrumental propia sintetizada en `render/video_pygame.py`
+(`soundtrack()`, variante pulso rítmico a 48 kHz mono), dedicada al
+dominio público bajo licencia **CC0 1.0 Universal**, sin mención ni pie
+dentro del vídeo.
