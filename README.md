@@ -43,10 +43,10 @@ MP4 final en `video/volumen-cilindricas-9x16-v110.mp4`.
 bash scripts/render_todo.sh
 ```
 
-El script usa el entorno de Skynet `/home/rixuko/venvs/reoxlab-render/bin/python`
-y la fuente `/home/rixuko/.fonts/Montserrat-Variable.ttf`. Se requieren
+El script usa el entorno de el equipo local `python3`
+y la fuente `Montserrat`. Se requieren
 `ffmpeg` y `ffprobe`. Las pruebas verifican la cuadratura, los rótulos,
-el esqueleto maestro de 45 s, la ausencia de créditos en pantalla y los
+el formato de la serie de 45 s, la ausencia de créditos en pantalla y los
 metadatos del MP4. La regla radial y la tabla se documentan en
 [el modelo](docs/modelo.md).
 
